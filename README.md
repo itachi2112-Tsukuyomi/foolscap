@@ -2,7 +2,7 @@
 
 A small collaborative document editor: write formatted documents in the browser, import Word, Markdown and text files, and share documents with other people as viewers or editors.
 
-- Live app: see `SUBMISSION.md`
+- Live app: https://foolscap-1ax4.onrender.com (the first visit can take about a minute)
 - Why it is built this way: `ARCHITECTURE.md`
 - How AI was used: `AI_WORKFLOW.md`
 
