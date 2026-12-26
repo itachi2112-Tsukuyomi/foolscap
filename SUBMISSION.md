@@ -2,7 +2,7 @@
 
 Candidate: Hitesh Chandak
 
-- **Live app:** TODO(Hitesh): paste the live URL
+- **Live app:** https://foolscap-1ax4.onrender.com
 - **Walkthrough video:** TODO(Hitesh): paste the video URL (also put it in `VIDEO_URL.txt`)
 - **Google Drive folder:** TODO(Hitesh): paste the folder link
 

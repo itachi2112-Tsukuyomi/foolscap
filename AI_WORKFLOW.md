@@ -3,7 +3,7 @@
 ## Tools
 
 - **Claude** (Claude Opus 5.6, used from Chrome's side panel) read the brief, proposed the scope, and wrote the application code, the tests and the first drafts of these documents.
-- TODO(Hitesh): add any other tool you used, such as Claude Code, and for what. Delete this line if there was none.
+- **Claude Code** (Claude Opus 5.6) set the project up from the README, reviewed the code, reproduced and fixed five problems with tests, and deployed it to Render.
 
 ## Where AI sped things up
 
